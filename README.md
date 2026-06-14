@@ -119,7 +119,7 @@ dS = theta * (mean_price - S) * dt + sigma * sqrt(dt) * W
 
 ```
 FutureTrade/
-├── main6.py          # Main application — all models + GUI + charts
+├── futuretrade.py    # Main application — all models + GUI + charts
 ├── requirements.txt  # Python dependencies
 ├── .gitignore        # Ignored files (venv, __pycache__, etc.)
 └── README.md         # This file
@@ -161,7 +161,7 @@ pip install -r requirements.txt
 ## 7. How to Run
 
 ```bash
-python main6.py
+python futuretrade.py
 ```
 
 The application will:
